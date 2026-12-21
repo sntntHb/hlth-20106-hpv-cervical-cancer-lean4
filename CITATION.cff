@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20106: Single-Dose HPV Budget Dominance, WHO 90-70-90 Elimination, Bipartite NGM Dose Allocation, and Vaccination-Screening Optimality"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20106-hpv-cervical-cancer-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - hpv-vaccination
+  - cervical-cancer
+  - global-health
+  - hlth-20106
