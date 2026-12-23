@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20106: HLTH-20106: Formal Epidemiological & Policy Theory for HPV Vaccination and Cervical Cancer Elimination in Sub-Saharan Africa (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20106</strong> (Eric Asempah, <em>Cervical Cancer Prevalence in sub-Saharan Africa and HPV Vaccination Policy: A Public Health Grand Challenge?</em>, <em>Journal of Cancer Immunology</em> *<em>3</em>*(2). It formalizes idealized mathematical structures related to <strong>HLTH-20106: Formal Epidemiological &amp; Policy Theory for HPV Vaccination and Cervical Cancer Elimination in Sub-Saharan Africa (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 2 main theorems are proved: (1) <code>single_dose_dominates_two_dose_iff</code> (single dose dominates two dose iff) establishes <code>(B / ((1 + 1) · c)) · e2 &lt; (B / c) · e1 ↔ e2 &lt; (1 + 1) · e1</code>; (2) <code>single_dose_ssa_witness</code> (single dose ssa witness) establishes <code>mkQ 9 10 &lt; (mkQ 1 1 + mkQ 1 1) · mkQ 4 5</code>. A concrete exact-rational witness <code>who_90_70_90_witness</code> over <code>RatQ</code> verifies <code>whoResidualRisk (mkQ 9 10) (mkQ 9 10) (mkQ 4 5) (mkQ 7 10) (mkQ 9 10) &lt; mkQ 1 10</code>.</p><p>All proofs are machine-checked in <code>HPVCervicalCancerResolution.lean</code> (1,236 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20106-hpv-cervical-cancer-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "hpv",
+    "cervical",
+    "cancer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.33696/cancerimmunol.3.043",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
